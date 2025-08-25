@@ -1,0 +1,22 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "WSL Debian": {
+            "path": "C:\\Windows\\System32\\wsl.exe",
+            "args": [
+                "-d",
+                "Debian"
+            ],
+            "icon": "terminal-ubuntu"
+        },
+        "WSL Bash": {
+            "path": "C:\\Windows\\System32\\wsl.exe",
+            "args": [
+                "-d",
+                "Debian",
+                "bash"
+            ],
+            "icon": "terminal-bash"
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "WSL Debian"
+}

@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  clip-edit-tool:
+    build: .
+    ports:
+      - "8247:3000"
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - .env
+    user: "1000:1000"  # Add user mapping to avoid permission issues
+    volumes:
+      - ./public/videos:/app/public/videos
+      - ./cookie.txt:/app/cookie.txt:rw
+      - ./cookie.txt:/app/cookies.txt:rw
+      - ./cookie.txt:/tmp/cookie.txt:rw  # Add temp location for better permissions
+      - video_temp:/tmp/videos
+      - yt_dlp_cache:/root/.cache/yt-dlp
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  video_temp:
+  yt_dlp_cache:

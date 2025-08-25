@@ -1,0 +1,164 @@
+# Dependencies
+node_modules
+.bun
+.venv
+__pycache__
+
+# Build outputs
+.next
+dist
+build
+out
+
+# Development files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Version control
+.git
+.gitignore
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage and test files
+coverage
+.nyc_output
+.jest
+*.test.js
+*.test.ts
+*.test.tsx
+*.spec.js
+*.spec.ts
+*.spec.tsx
+__tests__/
+tests/
+
+# Cache directories
+.cache
+.turbo
+.eslintcache
+.next/cache
+.parcel-cache
+
+# Temporary files
+*.tmp
+*.temp
+/tmp
+
+# Documentation
+README.md
+*.md
+docs/
+
+# Docker files
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Additional exclusions for Next.js projects
+.vercel
+.storybook
+storybook-static
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+requirements.txt
+
+# Large executables and binaries (install fresh in container)
+*.exe
+ffmpeg-*
+ffprobe
+yt-dlp.exe
+
+# User-specific files and directories
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.local
+.config
+.npm
+.pm2
+.ssh
+Desktop/
+Desktop.pub
+snap/
+
+# Windows/WSL sync files
+*.bat
+*.ps1
+run-wsl-sync.bat
+sync-with-docker-wsl.sh
+sync-with-docker.bat
+sync-with-docker.ps1
+wsl-sync.sh
+
+# Large log files and cookies
+logs.txt
+*.log
+cookie_old.txt
+'C:\Users\skill\Desktop\test2 - Copy - Copy (2)\Altrd-youtube-main\cookie.txt'
+
+# Export and test files
+export_*.js
+instagram_*_export.js
+*.mp3
+*.mp4
+*.wav
+*.avi
+*.mov
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Lock files (keep bun.lock, exclude others)
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# TypeScript cache
+*.tsbuildinfo
+
+# User fonts (install proper ones in container)
+fonts/
+
+# Scripts directory (unless needed for production)
+scripts/
+
+# User-specific prompts
+.prompts
